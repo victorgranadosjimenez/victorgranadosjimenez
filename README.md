@@ -5,7 +5,7 @@
 
 - 💬 Puedes preguntarme sobre **Java, Spring, JavaScript, Html y Css**
 
-- 📫 Puedes contactarme en **granadosvictor01@gmail.com**
+- 📫 Puedes contactarme en **hola@victorgranados.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
